@@ -15,8 +15,8 @@ Powered by caffeine.
 ---
 
 <p>
-  <a href="https://github.com/yesisr" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github-light.svg" alt="GitHub" width="22" height="22"></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/bruno-paiva-5593a23a8/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.svg"><img src="assets/icons/linkedin-light.svg" alt="LinkedIn" width="22" height="22"></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:b.paiva.vnf@gmail.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/email-dark.svg"><img src="assets/icons/email-light.svg" alt="Email" width="22" height="22"></picture></a>
+  <a href="https://github.com/yesisr" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" alt="GitHub" width="22" height="22"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/bruno-paiva-5593a23a8/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="LinkedIn" width="22" height="22"></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:b.paiva.vnf@gmail.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email" width="22" height="22"></picture></a>
 </p>
 
