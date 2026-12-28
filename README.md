@@ -6,7 +6,7 @@
 # Bruno Paiva
 
 Informatics Systems Engineering student from Portugal.  
-Powered by caffeine.
+*Powered by caffeine.*
 
 ### Recent projects
 
