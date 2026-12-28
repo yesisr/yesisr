@@ -1,14 +1,17 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/city.png">
+  <img src="assets/city.gif" alt="A cat on a rooftop as a train crosses the city under a full moon." width="100%">
+</picture>
 
-#### Top Repositories
+# Bruno Paiva
 
+Informatics Systems Engineering student from Portugal.  
+Powered by caffeine.
 
-<a href="https://github.com/yesisr/github-readme-stats">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=yesisr&repo=github-readme-stats&theme=buefy" />
-</a>
-<a href="https://github.com/yesisr/anuraghazra.github.io">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=yesisr&repo=anuraghazra.github.io&theme=buefy" />
-</a>
+### Recent projects
 
-<br />
-<br />
+[Snowfall](https://github.com/yesisr/snowfall) · [Cereja](https://github.com/yesisr/cereja-cocktails) · [Snake](https://github.com/yesisr/pygame-snake)
 
+---
+
+[GitHub](https://github.com/yesisr) · [LinkedIn](https://www.linkedin.com/in/bruno-paiva-5593a23a8/) · [Email](mailto:b.paiva.vnf@gmail.com)
