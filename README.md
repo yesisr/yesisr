@@ -10,7 +10,7 @@ Computer Systems Engineering student from Portugal.
 
 ### Recent work
 
-[Pyroclast](https://github.com/AlienTekOrigin/Pyroclast/pull/233) · [Cereja](https://github.com/yesisr/cereja-cocktails) · [Snake](https://github.com/yesisr/pygame-snake) · [Snowfall](https://github.com/yesisr/snowfall) 
+[Pyroclast](https://github.com/AlienTekOrigin/Pyroclast/pull/233) · [Snowfall](https://github.com/yesisr/snowfall) · [Cereja](https://github.com/yesisr/cereja-cocktails) · [Snake](https://github.com/yesisr/pygame-snake) 
 
 ---
 
