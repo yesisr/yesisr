@@ -8,9 +8,9 @@
 Computer Systems Engineering student from Portugal.  
 *Powered by caffeine.*
 
-### Recent projects
+### Recent work
 
-[Snowfall](https://github.com/yesisr/snowfall) · [Cereja](https://github.com/yesisr/cereja-cocktails) · [Snake](https://github.com/yesisr/pygame-snake)
+[Snowfall](https://github.com/yesisr/snowfall) · [Cereja](https://github.com/yesisr/cereja-cocktails) · [Snake](https://github.com/yesisr/pygame-snake) · [Pyroclast](https://github.com/AlienTekOrigin/Pyroclast/pull/233)
 
 ---
 
